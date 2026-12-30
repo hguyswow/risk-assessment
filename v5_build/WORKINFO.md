@@ -604,7 +604,7 @@
 
 2. 🔑 DeepSeek API Key 강제 자동 연결 및 활성화
    - 사용자가 앱 설치 및 실행 시 즉각 AI(DeepSeek) 기능이 자동 연결된 상태로 기동해야 합니다.
-   - `aiService.js` 내의 `defaultAIConfig` 기본값을 DeepSeek 프로바이더(`provider: 'deepseek'`), API Key(`sk-741e2d6aa2364d5392f9bb7c54037f6f`), 모델명(`deepseek-chat`), 활성화(`enabled: true`)로 변경하여 탑재했습니다. (서브키 제외)
+   - `aiService.js` 내의 `defaultAIConfig` 기본값을 DeepSeek 프로바이더(`provider: 'deepseek'`), API Key(`[REDACTED]`), 모델명(`deepseek-chat`), 활성화(`enabled: true`)로 변경하여 탑재했습니다. (서브키 제외)
    - `index.html` 내의 `initAIConfig()` 함수 최초 기동 시점에 로컬스토리지를 검사하여, API Key가 누락되었거나 DeepSeek 설정이 유효하지 않을 경우 자동으로 선물용 기본 키 및 DeepSeek 설정을 복원 주입하는 자가 보정 알고리즘을 이식했습니다.
 
 3. 📈 애플리케이션 버전 일괄 판올림 (v5.5.19-gift)
